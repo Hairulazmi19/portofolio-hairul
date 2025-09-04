@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Raleway } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/navbar/navbar";
-import Footer from "@/components/navbar/footer";
+import Navbar from "@/components/navbar";
+import Footer from "@/components/footer";
 // import About from "@/app/about/page";
 // import ContactPage from "@/app/contact/page";
 
@@ -30,8 +30,6 @@ export default function RootLayout({
         <main className="min-h-screen">
           {children}
         </main>
-        {/* <About />
-        <ContactPage /> */}
         <Footer />
       </body>
     </html>
