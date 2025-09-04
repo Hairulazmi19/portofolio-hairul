@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const Hero = () => {
     return (
-        <section className="relative bg-gradient-to-b from-black via-[#0f172a] to-[#1a103d] text-white overflow-hidden">
+        <section id='hero' className="relative bg-gradient-to-b from-black via-[#0f172a] to-[#1a103d] text-white overflow-hidden">
             {/* Glow background effect */}
             <div className="absolute inset-0 -z-10">
                 <div className="absolute w-[350px] h-[350px] bg-cyan-500/15 rounded-full blur-3xl top-[-80px] left-[-120px]" />
